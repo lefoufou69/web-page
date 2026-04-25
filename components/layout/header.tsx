@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 import { StatusDot } from "@/components/primitives/status-dot";
 
 const NAV_ITEMS = [
-  { href: "#work", label: "Travail" },
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "À propos" },
-  { href: "#contact", label: "Contact" },
+  { href: "#work", label: "Aperçus" },
+  { href: "#difference", label: "Différence" },
+  { href: "#offer", label: "Offre" },
+  { href: "#process", label: "Déroulé" },
 ];
 
 export function Header() {
