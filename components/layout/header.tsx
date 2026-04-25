@@ -5,9 +5,9 @@ import { StatusDot } from "@/components/primitives/status-dot";
 
 const NAV_ITEMS = [
   { href: "#work", label: "Aperçus" },
-  { href: "#difference", label: "Différence" },
   { href: "#offer", label: "Offre" },
-  { href: "#process", label: "Déroulé" },
+  { href: "#faq", label: "FAQ" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function Header() {
